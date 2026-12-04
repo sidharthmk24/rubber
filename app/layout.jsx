@@ -1,23 +1,16 @@
 import './globals.css';
 
-const title = 'Snapa — A New Standard for Instant Photography';
+const title = 'HEVEX — Guided Rubber Tapping Knife';
 const description =
-  'Snapa is a new-generation instant camera with a 4-lens optical system, sonar autofocus, and large-format prints — full control from your phone.';
-const socialImage = '/assets/images/6a7487daad74a9c3cfd35273_Opengraph.jpg';
+  'HEVEX is a roller-and-ball guided knife for natural rubber tapping, with a beveled working edge and a contoured wooden grip.';
+const socialImage = '/assets/hevex/hero-desktop.webp';
 const product = {
   '@context': 'https://schema.org',
   '@type': 'Product',
-  name: 'Snapa Instant Camera',
+  name: 'HEVEX Guided Rubber Tapping Knife',
   image: socialImage,
   description,
-  brand: { '@type': 'Brand', name: 'Snapa' },
-  offers: {
-    '@type': 'Offer',
-    url: 'https://snapa.uprock.pro/',
-    priceCurrency: 'USD',
-    price: '250',
-    availability: 'https://schema.org/InStock',
-  },
+  brand: { '@type': 'Brand', name: 'HEVEX' },
 };
 export const metadata = {
   title,
@@ -28,43 +21,7 @@ export const metadata = {
     title,
     description,
   },
-  icons: {
-    icon: [
-      {
-        url: '/assets/images/6a748816883b99561d62f43d_Favicon_light.png',
-        type: 'image/png',
-        sizes: '32x32',
-        media: '(prefers-color-scheme: light)',
-      },
-      {
-        url: '/assets/images/6a7488291f040356ebae5c10_Favicon_dark.png',
-        type: 'image/png',
-        sizes: '32x32',
-        media: '(prefers-color-scheme: dark)',
-      },
-      {
-        url: '/assets/images/6a74881631d22c447d988806_Favicon_light.png',
-        type: 'image/png',
-        sizes: '48x48',
-      },
-      {
-        url: '/assets/images/6a748830f402f336d55063de_Webclip.png',
-        type: 'image/png',
-        sizes: '192x192',
-      },
-      {
-        url: '/assets/images/6a7488303928dbb410a27c8d_Webclip.png',
-        type: 'image/png',
-        sizes: '512x512',
-      },
-    ],
-    apple: [
-      {
-        url: '/assets/images/6a7488301f040356ebae5cea_Webclip.png',
-        sizes: '180x180',
-      },
-    ],
-  },
+  icons: { icon: { url: '/assets/hevex/icon.svg', type: 'image/svg+xml' } },
 };
 export default function RootLayout({ children }) {
   return (

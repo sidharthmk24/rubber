@@ -2731,15 +2731,15 @@ figcaption {
 }
 
 .mask-scroll_screen.is-1 {
-  background-image: url("/assets/images/6a70cfe774d52990f5682487_mask-scroll-1.webp");
+  background-image: url("/assets/hevex/design-guides.webp");
 }
 
 .mask-scroll_screen.is-2 {
-  background-image: url("/assets/images/6a70cfe7fa41638c9fa25f9d_mask-scroll-2.webp");
+  background-image: url("/assets/hevex/design-edge.webp");
 }
 
 .mask-scroll_screen.is-3 {
-  background-image: url("/assets/images/6a70cfe7f2ad69dfe113d22b_mask-scroll-3.webp");
+  background-image: url("/assets/hevex/design-grip.webp");
 }
 
 .scroll-mask_title {
@@ -2858,19 +2858,19 @@ figcaption {
 }
 
 .choose_screen.is-1 {
-  background-image: url("/assets/images/6a70eb0dcb299a5494cf3b4e_choose-01.webp");
+  background-image: url("/assets/hevex/gallery-grove.webp");
 }
 
 .choose_screen.is-2 {
-  background-image: url("/assets/images/6a70eb0d701b0ed33a41e215_choose-02.webp");
+  background-image: url("/assets/hevex/gallery-latex.webp");
 }
 
 .choose_screen.is-3 {
-  background-image: url("/assets/images/6a70eb0d3a04a595027e550c_choose-03.webp");
+  background-image: url("/assets/hevex/gallery-mechanism.webp");
 }
 
 .choose_screen.is-4 {
-  background-image: url("/assets/images/6a70eb0d510b60efd201813a_choose-04.webp");
+  background-image: url("/assets/hevex/gallery-wood.webp");
 }
 
 .choose_title {
@@ -3363,7 +3363,7 @@ figcaption {
 
 .footer_bg {
   z-index: 1;
-  background-image: url("/assets/images/6a733fc8c70466a25c09aa88_-D-Footer.webp");
+  background-image: url("/assets/hevex/footer-desktop.webp");
   @apply [background-position:50%] bg-no-repeat bg-cover absolute inset-0;
   transform: scale(1.2);
 }
@@ -3723,6 +3723,53 @@ figcaption {
   left: 1rem;
 }
 
+.form_cards-wrap--split {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.form_cards-wrap--split .product-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) min(38%, 6.25rem);
+  align-items: center;
+  gap: .75rem;
+  height: auto;
+  min-height: 6.25rem;
+}
+
+.form_cards-wrap--split .product-card::before,
+.form_cards-wrap--split .product-card::after {
+  display: none;
+}
+
+.form_cards-wrap--split .product-card:has(.product-card_item:focus-visible) {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.product-card_copy {
+  display: grid;
+  gap: .375rem;
+  overflow-wrap: anywhere;
+}
+
+.form_cards-wrap--split .product-card_price {
+  position: static;
+  color: #010d18a6;
+  font-size: .875rem;
+  letter-spacing: -.0175rem;
+}
+
+.form_cards-wrap--split .product-card_image {
+  aspect-ratio: 1;
+  height: auto;
+}
+
+@media screen and (max-width: 479px) {
+  .form_cards-wrap--split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
 .form_products-list {
   grid-column-gap: 1.875rem;
   grid-row-gap: 1.875rem;
@@ -3830,6 +3877,10 @@ figcaption {
   margin-left: -2.0625rem;
 }
 
+:is(.preloader_logo, .hero_logo) > :is(.a, .p, .a2) {
+  margin-left: -.067em;
+}
+
 .footer_link-title {
   opacity: .8;
   letter-spacing: -.0175rem;
@@ -3855,7 +3906,7 @@ figcaption {
 
 .hero_bg {
   z-index: 0;
-  background-image: url("/assets/images/6a69b30fcc24456128ed15b7_-D-hero.webp");
+  background-image: url("/assets/hevex/hero-desktop.webp");
   @apply [background-position:50%] bg-no-repeat bg-cover absolute inset-0 overflow-hidden;
 }
 
@@ -4151,7 +4202,7 @@ figcaption {
     letter-spacing: -.035rem;
     font-size: .875rem;
   }.footer_bg {
-    background-image: url("/assets/images/6a733fc8bddfc8b24b294b2a_-T-Footer.webp");
+    background-image: url("/assets/hevex/footer-tablet.webp");
   }.footer_title {
     letter-spacing: -.42rem;
     @apply w-full;
@@ -4243,21 +4294,21 @@ figcaption {
   }.n, .a, .p, .a2 {
     margin-left: -1rem;
   }.hero_bg {
-    background-image: url("/assets/images/6a69d0709e21daca43427697_-T-hero.webp");
+    background-image: url("/assets/hevex/hero-tablet.webp");
   }.choose_screen.is-1 {
-    background-image: url("/assets/images/6a70eb0dcb299a5494cf3b4e_choose-01-t.webp");
+    background-image: url("/assets/hevex/gallery-grove.webp");
   }.choose_screen.is-2 {
-    background-image: url("/assets/images/6a70eb0d701b0ed33a41e215_choose-02-t.webp");
+    background-image: url("/assets/hevex/gallery-latex.webp");
   }.choose_screen.is-3 {
-    background-image: url("/assets/images/6a70eb0d3a04a595027e550c_choose-03-t.webp");
+    background-image: url("/assets/hevex/gallery-mechanism.webp");
   }.choose_screen.is-4 {
-    background-image: url("/assets/images/6a70eb0d510b60efd201813a_choose-04-t.webp");
+    background-image: url("/assets/hevex/gallery-wood.webp");
   }.mask-scroll_screen.is-1 {
-    background-image: url("/assets/images/6a70cfe774d52990f5682487_mask-scroll-1-t.webp");
+    background-image: url("/assets/hevex/design-guides.webp");
   }.mask-scroll_screen.is-2 {
-    background-image: url("/assets/images/6a70cfe7fa41638c9fa25f9d_mask-scroll-2-t.webp");
+    background-image: url("/assets/hevex/design-edge.webp");
   }.mask-scroll_screen.is-3 {
-    background-image: url("/assets/images/6a70cfe7f2ad69dfe113d22b_mask-scroll-3-t.webp");
+    background-image: url("/assets/hevex/design-grip.webp");
   }
 
   /* Tablet overrides for the line/word-mask spacing compensation below (991px block) */
@@ -4297,21 +4348,21 @@ figcaption {
   }h6 {
     font-size: .875rem;
   }.footer_bg {
-    background-image: url("/assets/images/6a733fc89e4abae09bf62c01_-M-Footer.webp");
+    background-image: url("/assets/hevex/footer-mobile.webp");
   }.choose_screen.is-1 {
-    background-image: url("/assets/images/6a70eb0dcb299a5494cf3b4e_choose-01-m.webp");
+    background-image: url("/assets/hevex/gallery-grove.webp");
   }.choose_screen.is-2 {
-    background-image: url("/assets/images/6a70eb0d701b0ed33a41e215_choose-02-m.webp");
+    background-image: url("/assets/hevex/gallery-latex.webp");
   }.choose_screen.is-3 {
-    background-image: url("/assets/images/6a70eb0d3a04a595027e550c_choose-03-m.webp");
+    background-image: url("/assets/hevex/gallery-mechanism.webp");
   }.choose_screen.is-4 {
-    background-image: url("/assets/images/6a70eb0d510b60efd201813a_choose-04-m.webp");
+    background-image: url("/assets/hevex/gallery-wood.webp");
   }.mask-scroll_screen.is-1 {
-    background-image: url("/assets/images/6a70cfe774d52990f5682487_mask-scroll-1-m.webp");
+    background-image: url("/assets/hevex/design-guides.webp");
   }.mask-scroll_screen.is-2 {
-    background-image: url("/assets/images/6a70cfe7fa41638c9fa25f9d_mask-scroll-2-m.webp");
+    background-image: url("/assets/hevex/design-edge.webp");
   }.mask-scroll_screen.is-3 {
-    background-image: url("/assets/images/6a70cfe7f2ad69dfe113d22b_mask-scroll-3-m.webp");
+    background-image: url("/assets/hevex/design-grip.webp");
   }
 
   /* Mobile overrides for the line/word-mask spacing compensation (767px block) */
@@ -4571,7 +4622,7 @@ figcaption {
   }.n, .a, .p, .a2 {
     margin-left: -.625rem;
   }.hero_bg {
-    background-image: url("/assets/images/6a69d070d206b6a606fe4dea_-M-hero.webp");
+    background-image: url("/assets/hevex/hero-mobile.webp");
   }}
 
 #w-node-c8bf3db0-9c05-4339-aa37-6b6159ae9ed2-04a25b14 {

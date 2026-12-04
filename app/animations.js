@@ -407,35 +407,25 @@ export function startSnapaMotion() {
     }
 
     function begin() {
-      var titleLines = [];
-      var subLines = [];
+      let revealStarted = false;
 
-      if (title) {
-        SplitText.create(title, {
+      function splitHeroLines(element, linesClass) {
+        return SplitText.create(element, {
           type: 'lines',
           mask: 'lines',
-          linesClass: 'heroTitleLine',
+          linesClass,
           autoSplit: true,
-          onSplit: function (self) {
-            titleLines = self.lines;
-            gsap.set(titleLines, { yPercent: 100 });
+          onSplit(split) {
+            gsap.set(split.lines, { yPercent: revealStarted ? 0 : 100 });
           },
         });
       }
 
+      const titleSplit = title ? splitHeroLines(title, 'heroTitleLine') : null;
+      const subtitleSplits = [];
       subWraps.forEach(function (wrap) {
-        var sub = wrap.querySelector('.hero_sub');
-        if (!sub) return;
-        SplitText.create(sub, {
-          type: 'lines',
-          mask: 'lines',
-          linesClass: 'heroSubLine',
-          autoSplit: true,
-          onSplit: function (self) {
-            subLines = subLines.concat(self.lines);
-            gsap.set(self.lines, { yPercent: 100 });
-          },
-        });
+        const sub = wrap.querySelector('.hero_sub');
+        if (sub) subtitleSplits.push(splitHeroLines(sub, 'heroSubLine'));
       });
 
       waitForPreloaderDone().then(function () {
@@ -454,19 +444,28 @@ export function startSnapaMotion() {
           });
         }
 
-        tl.addLabel('textReveal');
-        if (titleLines.length)
-          tl.to(
-            titleLines,
-            { yPercent: 0, duration: 0.7, ease: 'power3.out', stagger: 0.08 },
-            'textReveal',
-          );
-        if (subLines.length)
-          tl.to(
-            subLines,
-            { yPercent: 0, duration: 0.5, ease: 'power3.out', stagger: 0.06 },
-            'textReveal',
-          );
+        tl.call(function () {
+          revealStarted = true;
+          // A resize during the intro can replace the split lines before this reveal.
+          const titleLines = titleSplit?.lines ?? [];
+          const subLines = subtitleSplits.flatMap((split) => split.lines);
+          if (titleLines.length) {
+            gsap.to(titleLines, {
+              yPercent: 0,
+              duration: 0.7,
+              ease: 'power3.out',
+              stagger: 0.08,
+            });
+          }
+          if (subLines.length) {
+            gsap.to(subLines, {
+              yPercent: 0,
+              duration: 0.5,
+              ease: 'power3.out',
+              stagger: 0.06,
+            });
+          }
+        });
       });
     }
 
@@ -1852,22 +1851,6 @@ export function startSnapaMotion() {
           if (card) card.classList.toggle('is-active', input.checked);
         });
 
-      var totalEl = orderForm.querySelector('.order-form_total-value');
-      if (totalEl) {
-        var checked = orderForm.querySelectorAll(
-          'input[type="radio"]:checked, input[type="checkbox"]:checked',
-        );
-        var total = 0;
-        checked.forEach(function (input) {
-          total += parseFloat(input.dataset.price) || 0;
-        });
-        totalEl.textContent = new Intl.NumberFormat('en-US', {
-          style: 'currency',
-          currency: 'USD',
-          minimumFractionDigits: 0,
-          maximumFractionDigits: 0,
-        }).format(total);
-      }
     }
 
     function openPopup() {
@@ -1931,19 +1914,10 @@ export function startSnapaMotion() {
     });
   })();
 
-  // Local order form and price calculation.
+  // Local enquiry form and selection state.
   (function () {
     var form = document.querySelector('.order-form');
     if (!form) return;
-
-    var totalEl = form.querySelector('.order-form_total-value');
-
-    var priceFormatter = new Intl.NumberFormat('en-US', {
-      style: 'currency',
-      currency: 'USD',
-      minimumFractionDigits: 0,
-      maximumFractionDigits: 0,
-    });
 
     function syncGroup(name) {
       var inputs = form.querySelectorAll('input[name="' + name + '"]');
@@ -1954,18 +1928,6 @@ export function startSnapaMotion() {
       });
     }
 
-    function updateTotal() {
-      if (!totalEl) return;
-      var checked = form.querySelectorAll(
-        'input[type="radio"]:checked, input[type="checkbox"]:checked',
-      );
-      var total = 0;
-      checked.forEach(function (input) {
-        total += parseFloat(input.dataset.price) || 0;
-      });
-      totalEl.textContent = priceFormatter.format(total);
-    }
-
     form.addEventListener('change', function (e) {
       var input = e.target;
       if (
@@ -1974,7 +1936,6 @@ export function startSnapaMotion() {
       )
         return;
       syncGroup(input.name);
-      updateTotal();
     });
 
     form
@@ -1982,7 +1943,6 @@ export function startSnapaMotion() {
       .forEach(function (input) {
         if (input.checked) syncGroup(input.name);
       });
-    updateTotal();
 
     var formContent = document.querySelector('.form-content');
     var requiredInputs = form.querySelectorAll('.form_field .input[required]');

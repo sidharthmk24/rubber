@@ -2,11 +2,11 @@ export function Hero() {
   return (
     <section id="hero" className="section-hero">
       <div className="hero_logo">
-        <div className="s">S</div>
-        <div className="n">n</div>
-        <div className="a">a</div>
-        <div className="p">p</div>
-        <div className="a2">a</div>
+        <div className="s">H</div>
+        <div className="n">E</div>
+        <div className="a">V</div>
+        <div className="p">E</div>
+        <div className="a2">X</div>
       </div>
       <div className="hero_navbar">
         <div className="logo w-embed">
@@ -17,30 +17,30 @@ export function Hero() {
           >
             {'\n'}
             <path
-              d="M30.3184 0.5C32.418 0.5 34.2979 0.871094 35.958 1.61328C37.6182 2.3457 38.9316 3.37598 39.8984 4.7041C40.8555 6.03223 41.334 7.58008 41.334 9.34766C41.334 11.4961 40.6211 13.2197 39.1953 14.5186C37.7598 15.8076 35.8066 16.7695 33.3359 17.4043L29.9229 18.2832C28.8486 18.5566 27.9111 18.8691 27.1104 19.2207C26.2998 19.5625 25.6699 19.9922 25.2207 20.5098C25.0512 20.7013 24.9126 20.9121 24.8057 21.1426C24.8696 21.5691 24.9023 22.0173 24.9023 22.4873C24.9023 22.9523 24.8695 23.4023 24.8066 23.8379C24.9317 24.1432 25.0973 24.4311 25.3086 24.6992C25.8164 25.334 26.5195 25.832 27.418 26.1934C28.3066 26.5449 29.3418 26.7207 30.5234 26.7207C31.6562 26.7207 32.6816 26.5498 33.5996 26.208C34.5078 25.8662 35.2451 25.3486 35.8115 24.6553C36.3779 23.9619 36.7002 23.0928 36.7783 22.0479H42.125C42.0469 24.04 41.5293 25.7295 40.5723 27.1162C39.6055 28.5029 38.2676 29.5576 36.5586 30.2803C34.8398 31.0029 32.8135 31.3643 30.4795 31.3643C28.0771 31.3643 26.0312 30.9932 24.3418 30.251C23.4507 29.8567 22.6708 29.3819 22 28.8291C21.3292 29.3819 20.5493 29.8567 19.6582 30.251C17.9688 30.9932 15.9229 31.3643 13.5205 31.3643C11.1865 31.3643 9.16016 31.0029 7.44141 30.2803C5.73242 29.5576 4.39453 28.5029 3.42773 27.1162C2.4707 25.7295 1.95313 24.04 1.875 22.0479H7.22168C7.2998 23.0928 7.62207 23.9619 8.18848 24.6553C8.75488 25.3486 9.49219 25.8662 10.4004 26.208C11.3184 26.5498 12.3438 26.7207 13.4766 26.7207C14.6582 26.7207 15.6934 26.5449 16.582 26.1934C17.4805 25.832 18.1836 25.334 18.6914 24.6992C18.9026 24.4312 19.0673 24.1431 19.1924 23.8379C19.1295 23.4024 19.0977 22.9522 19.0977 22.4873C19.0977 22.0173 19.1294 21.5691 19.1934 21.1426C19.0865 20.9123 18.9487 20.7012 18.7793 20.5098C18.3301 19.9922 17.7002 19.5625 16.8896 19.2207C16.0889 18.8691 15.1514 18.5566 14.0771 18.2832L10.6641 17.4043C8.19336 16.7695 6.24023 15.8076 4.80469 14.5186C3.37891 13.2197 2.66602 11.4961 2.66602 9.34766C2.66602 7.58008 3.14453 6.03223 4.10156 4.7041C5.06836 3.37598 6.38184 2.3457 8.04199 1.61328C9.70215 0.871094 11.582 0.5 13.6816 0.5C15.8105 0.5 17.6758 0.871094 19.2773 1.61328C20.3342 2.09367 21.2414 2.6985 22 3.42676C22.7586 2.6985 23.6658 2.09367 24.7227 1.61328C26.3242 0.871094 28.1895 0.5 30.3184 0.5ZM30.3916 5.09961C28.7803 5.09961 27.4717 5.45605 26.4658 6.16895C25.4502 6.88184 24.874 7.87793 24.7373 9.15723H19.2627C19.126 7.87793 18.5498 6.88184 17.5342 6.16895C16.5283 5.45605 15.2197 5.09961 13.6084 5.09961C12.4756 5.09961 11.5039 5.27051 10.6934 5.6123C9.88281 5.9541 9.2627 6.41797 8.83301 7.00391C8.40332 7.58984 8.18359 8.25879 8.17383 9.01074C8.17383 9.63574 8.31543 10.1777 8.59863 10.6367C8.8916 11.0957 9.28711 11.4863 9.78516 11.8086C10.2832 12.1211 10.835 12.3848 11.4404 12.5996C12.0459 12.8145 12.6563 12.9951 13.2715 13.1416L16.084 13.8447C17.2168 14.1084 18.3057 14.4648 19.3506 14.9141C20.331 15.3317 21.2137 15.8515 22 16.4717C22.7863 15.8515 23.669 15.3317 24.6494 14.9141C25.6943 14.4648 26.7832 14.1084 27.916 13.8447L30.7285 13.1416C31.3437 12.9951 31.9541 12.8145 32.5596 12.5996C33.165 12.3848 33.7168 12.1211 34.2148 11.8086C34.7129 11.4863 35.1084 11.0957 35.4014 10.6367C35.6846 10.1777 35.8262 9.63574 35.8262 9.01074C35.8164 8.25879 35.5967 7.58984 35.167 7.00391C34.7373 6.41797 34.1172 5.9541 33.3066 5.6123C32.4961 5.27051 31.5244 5.09961 30.3916 5.09961Z"
+              d="M5 4h6v9h22V4h6v24h-6v-9H11v9H5z M19 7l3-4 3 4-3 4z"
               fill="currentcolor"
             />
             {'\n'}
           </svg>
         </div>
         <a href="#" className="button w-button">
-          Order
+          Enquire
         </a>
       </div>
       <div className="hero_bottom">
         <div className="hero_bottom-left">
           <div className="hero_bottom-sub-wrap">
-            <p className="hero_sub">A New Standard for Instant Photography</p>
+            <p className="hero_sub">A Guided Knife for Natural Rubber Tapping</p>
           </div>
           <div className="hero_bottom-sub-wrap">
             <p className="hero_sub">
-              Ergonomic Design Made for Comfortable Shooting
+              Roller &amp; Ball Guides and a Contoured Wood Grip
             </p>
           </div>
         </div>
         <h1 className="hero_title">
-          A new generation instant camera built for people who want better
-          photos and real printed memories
+          A roller-and-ball guided knife made for the work of tapping natural
+          rubber
         </h1>
       </div>
       <div className="hero_bg" />
@@ -54,12 +54,11 @@ export function About() {
       <div className="about_pin">
         <div className="about_content">
           <h2 className="about_title">
-            Snapa is a new generation instant camera built for people who want
-            better photos and real printed memories.
+            HEVEX is a hand-guided rubber tapping knife that brings two rounded
+            guides, a beveled cutting edge, and a shaped wooden grip together.
           </h2>
           <p className="about_sub">
-            Instant photography reimagined with clean design, powerful features,
-            and photographs worth keeping.
+            Designed around the contact between the hand, the tool, and the bark.
           </p>
         </div>
       </div>
@@ -77,41 +76,41 @@ export function CameraFeatures() {
         <div className="feature-scroll_image-wrap">
           <div className="feature-scroll_image-slide is-1">
             <img
-              src="/assets/images/6a6b293eaba34143f681f67b_feuture-scroll_01.webp"
+              src="/assets/hevex/feature-guides.webp"
               loading="lazy"
               sizes="(max-width: 991px) 100vw, 60vw"
-              srcSet="/assets/images/6a6b293eaba34143f681f67b_feuture-scroll_01-p-500.webp 500w, /assets/images/6a6b293eaba34143f681f67b_feuture-scroll_01-p-800.webp 800w, /assets/images/6a6b293eaba34143f681f67b_feuture-scroll_01-p-1080.webp 1080w, /assets/images/6a6b293eaba34143f681f67b_feuture-scroll_01-p-1600.webp 1600w, /assets/images/6a6b293eaba34143f681f67b_feuture-scroll_01.webp 1830w"
-              alt="Snapa camera's 4-lens optical system"
+              srcSet="/assets/hevex/feature-guides-500.webp 500w, /assets/hevex/feature-guides-800.webp 800w, /assets/hevex/feature-guides.webp 1180w"
+              alt="HEVEX roller-and-ball guide assembly beside the cutting head"
               className="feature-scroll_img"
             />
           </div>
           <div className="feature-scroll_image-slide is-2">
             <img
-              src="/assets/images/6a6b293efa34ad2ecf59fc2d_feuture-scroll_02.webp"
+              src="/assets/hevex/feature-posts.webp"
               loading="lazy"
               sizes="(max-width: 991px) 100vw, 60vw"
-              srcSet="/assets/images/6a6b293efa34ad2ecf59fc2d_feuture-scroll_02-p-500.webp 500w, /assets/images/6a6b293efa34ad2ecf59fc2d_feuture-scroll_02-p-800.webp 800w, /assets/images/6a6b293efa34ad2ecf59fc2d_feuture-scroll_02-p-1080.webp 1080w, /assets/images/6a6b293efa34ad2ecf59fc2d_feuture-scroll_02-p-1600.webp 1600w, /assets/images/6a6b293efa34ad2ecf59fc2d_feuture-scroll_02.webp 1830w"
-              alt="Snapa camera's sonar autofocus sensor"
+              srcSet="/assets/hevex/feature-posts-500.webp 500w, /assets/hevex/feature-posts-800.webp 800w, /assets/hevex/feature-posts.webp 1180w"
+              alt="The two threaded posts and rounded guide tips on HEVEX"
               className="feature-scroll_img"
             />
           </div>
           <div className="feature-scroll_image-slide is-3">
             <img
-              src="/assets/images/6a6b293ef1b3879973dca6ee_feuture-scroll_03.webp"
+              src="/assets/hevex/feature-edge.webp"
               loading="lazy"
               sizes="(max-width: 991px) 100vw, 60vw"
-              srcSet="/assets/images/6a6b293ef1b3879973dca6ee_feuture-scroll_03-p-500.webp 500w, /assets/images/6a6b293ef1b3879973dca6ee_feuture-scroll_03-p-800.webp 800w, /assets/images/6a6b293ef1b3879973dca6ee_feuture-scroll_03-p-1080.webp 1080w, /assets/images/6a6b293ef1b3879973dca6ee_feuture-scroll_03-p-1600.webp 1600w, /assets/images/6a6b293ef1b3879973dca6ee_feuture-scroll_03.webp 1830w"
-              alt="Snapa camera's integrated flash"
+              srcSet="/assets/hevex/feature-edge-500.webp 500w, /assets/hevex/feature-edge-800.webp 800w, /assets/hevex/feature-edge.webp 1180w"
+              alt="Close-up of the beveled edge on the HEVEX tapping knife"
               className="feature-scroll_img"
             />
           </div>
           <div className="feature-scroll_image-slide is-4">
             <img
-              src="/assets/images/6a6b293e1629e045a37311a4_feuture-scroll_04.webp"
+              src="/assets/hevex/feature-grip.webp"
               loading="lazy"
               sizes="(max-width: 991px) 100vw, 60vw"
-              srcSet="/assets/images/6a6b293e1629e045a37311a4_feuture-scroll_04-p-500.webp 500w, /assets/images/6a6b293e1629e045a37311a4_feuture-scroll_04-p-800.webp 800w, /assets/images/6a6b293e1629e045a37311a4_feuture-scroll_04-p-1080.webp 1080w, /assets/images/6a6b293e1629e045a37311a4_feuture-scroll_04-p-1600.webp 1600w, /assets/images/6a6b293e1629e045a37311a4_feuture-scroll_04.webp 1830w"
-              alt="Snapa camera printing a large-format instant photo"
+              srcSet="/assets/hevex/feature-grip-500.webp 500w, /assets/hevex/feature-grip-800.webp 800w, /assets/hevex/feature-grip.webp 1180w"
+              alt="The curved wooden grip and black shank of HEVEX"
               className="feature-scroll_img"
             />
           </div>
@@ -121,22 +120,22 @@ export function CameraFeatures() {
           <div className="feature-scroll_list">
             <div className="feature-scroll_list-item">
               <div className="list-item_num">01.</div>
-              <h3 className="list-item_title">4-Lens Optical System</h3>
+              <h3 className="list-item_title">Roller &amp; Ball Guides</h3>
               <div className="list-item_line" />
             </div>
             <div className="feature-scroll_list-item">
               <div className="list-item_num">02.</div>
-              <h3 className="list-item_title">Sonar Autofocus</h3>
+              <h3 className="list-item_title">Threaded Guide Posts</h3>
               <div className="list-item_line" />
             </div>
             <div className="feature-scroll_list-item">
               <div className="list-item_num">03.</div>
-              <h3 className="list-item_title">Powerful Integrated Flash</h3>
+              <h3 className="list-item_title">Beveled Cutting Edge</h3>
               <div className="list-item_line" />
             </div>
             <div className="feature-scroll_list-item">
               <div className="list-item_num">04.</div>
-              <h3 className="list-item_title">Large-Format Instant Printing</h3>
+              <h3 className="list-item_title">Contoured Wooden Grip</h3>
               <div className="list-item_line" />
             </div>
           </div>
@@ -163,31 +162,30 @@ export function CameraDesign() {
         className="mask-scroll_pin"
       >
         <div className="mask-scroll_screen is-1">
-          <h2 className="scroll-mask_title">Flat Base + Stability</h2>
+          <h2 className="scroll-mask_title">Two Contact Points</h2>
           <p className="scroll-mask_sub">
-            A flat base allows the camera to stand securely on tables, shelves,
-            or other flat surfaces.
+            Two rounded guides sit beside the cutting head to provide points of
+            contact with the bark.
           </p>
         </div>
         <div className="mask-scroll_screen is-2">
           <h2 className="scroll-mask_title">
-            Physical Shutter <br />
-            Button
+            An Angled <br />
+            Working Edge
           </h2>
           <p className="scroll-mask_sub">
-            A mechanical shutter button with tactile feedback makes every shot
-            feel deliberate.
+            The curved metal head ends in a short, beveled working edge.
           </p>
         </div>
         <div className="mask-scroll_screen is-3">
           <h2 className="scroll-mask_title">
-            Thumb Rest
+            Contoured
             <br />
-            Built In
+            Wood Grip
           </h2>
           <p className="scroll-mask_sub">
-            A discreet rear thumb rest improves stability and control during
-            one-handed shooting.
+            The grip curves into the palm, keeping the hand behind the working
+            edge.
           </p>
         </div>
       </div>
@@ -209,32 +207,31 @@ export function Prints() {
       <div className="big-print_pin">
         <div className="big-print_left">
           <h2 className="big-print_title">
-            <span className="opacity big-print_title-lead">_</span>Bigg prints
+            <span className="opacity big-print_title-lead">_</span>In the grove
             <span className="opacity">_</span>
           </h2>
           <div className="big-print_size">
-            <div className="big-print_size-text">Print size:</div>
+            <div className="big-print_size-text">Guide points:</div>
             <div className="big-print_size-num">
-              3<span className="big-print_size-x">x</span>4
+              2<span className="big-print_size-x">×</span>
               <span className="opacity">_</span>
             </div>
             <div className="big-print_size-text">
-              3 × 4 in Larger than most instant formats
+              Two rounded guides alongside the edge
             </div>
           </div>
           <p className="big-print_sub">
-            Snapa prints photos in a larger format than standard instant
-            cameras. More space for faces, textures, and composition — without
-            compressing the image.
+            Natural latex flows from the tapping cut in the bark along a small
+            spout and into a collection cup.
           </p>
         </div>
         <div className="big-print_img-wrap">
           <img
-            src="/assets/images/6a70d6fe58ab09e58b836fd3_big-print.webp"
+            src="/assets/hevex/field-latex.webp"
             loading="lazy"
             sizes="100vw"
-            srcSet="/assets/images/6a70d6fe58ab09e58b836fd3_big-print-p-500.webp 500w, /assets/images/6a70d6fe58ab09e58b836fd3_big-print-p-800.webp 800w, /assets/images/6a70d6fe58ab09e58b836fd3_big-print-p-1080.webp 1080w, /assets/images/6a70d6fe58ab09e58b836fd3_big-print-p-1600.webp 1600w, /assets/images/6a70d6fe58ab09e58b836fd3_big-print.webp 1830w"
-            alt="Large-format instant photo printed by Snapa camera"
+            srcSet="/assets/hevex/field-latex-500.webp 500w, /assets/hevex/field-latex-800.webp 800w, /assets/hevex/field-latex.webp 1180w"
+            alt="Illustration of white latex dripping from rubber tree bark into a collection cup"
             className="big-print_img"
           />
         </div>
@@ -252,14 +249,14 @@ export function PresetGallery() {
       >
         <div className="choose_circle-screen">
           <h2 className="choose_title">
-            Choose<span className="opacity">_</span>
+            Explore<span className="opacity">_</span>
           </h2>
           <div className="choose_name-wrap">
             <div className="choose_name-list">
-              <div className="choose_name">Powder Light</div>
-              <div className="choose_name is-next">Honey Haze</div>
-              <div className="choose_name is-next">Midnight Bloom</div>
-              <div className="choose_name is-next">Moon Dust</div>
+              <div className="choose_name">The Grove</div>
+              <div className="choose_name is-next">Latex Flow</div>
+              <div className="choose_name is-next">Metalwork</div>
+              <div className="choose_name is-next">Wood Grain</div>
             </div>
           </div>
           <div className="choose_circles-wrap">
@@ -311,8 +308,8 @@ export function PresetGallery() {
         <div className="choose_screen is-4" />
         <div className="choose_footer">
           <div className="choose_footer-text-wrap">
-            <div className="footer_text-1">April 2026</div>
-            <div className="footer_text-2">Italy</div>
+            <div className="footer_text-1">Field Notes</div>
+            <div className="footer_text-2">Natural Rubber</div>
           </div>
         </div>
       </div>
@@ -338,24 +335,23 @@ export function PresetDetails() {
     <section id="presets" className="section-presets">
       <div className="presets_pin">
         <h2 className="presets_title">
-          Presets <br />
-          that shape your image
+          From the grove <br />
+          to the tool
         </h2>
         <div className="presets_text-row">
           <p className="presets_text text-1">
-            More space for detail, faces, and atmosphere in&nbsp;every
-            photograph.
+            Rubber tapping begins at the bark of the Hevea tree.
           </p>
           <p className="presets_text text-2">
-            Natural tones and balanced contrast that stay vivid over time.
+            A cup collects the milky latex that follows the tapping cut.
           </p>
         </div>
         <div className="presets_text-row--bottom">
           <p className="presets_text text-3">
-            Thick, tactile paper designed to feel as good as it looks.
+            The curved metal head carries the guides and the working edge.
           </p>
           <p className="presets_text text-4">
-            A real photograph you can hold, keep, and share.
+            A shaped wooden handle sits at the other end of the shank.
           </p>
         </div>
       </div>
@@ -372,81 +368,75 @@ export function PhoneApp() {
       >
         <div className="control_title-item">
           <h2 className="control_title">
-            Control <span className="no-wrap">the Shoot</span>{' '}
-            <span className="no-wrap">from your Phone</span>
+            Inside <span className="no-wrap">the HEVEX</span>{' '}
+            <span className="no-wrap">Field Guide</span>
           </h2>
           <p className="control_sub">
-            Snapa connects to a mobile app for iOS{' '}
-            <span className="text-span-3">and Android,</span> turning your
-            smartphone into <span className="text-span-4">a remote</span>{' '}
-            viewfinder and control center.
+            Four views of <span className="text-span-3">the field and tool,</span>{' '}
+            from the working edge to <span className="text-span-4">the latex cup.</span>
           </p>
         </div>
         <div className="control_item step-4">
           <div className="control_item-line" />
           <h3 className="control_item-title step-4">
-            Print from your smartphone gallery
+            Latex Collection
           </h3>
           <p className="control_item-sub step-4">
-            Send selected images from your phone to the camera and print them
-            instantly.
+            A small spout directs the flow from the bark into a collection cup.
           </p>
         </div>
         <div className="control_item step-3">
           <div className="control_item-line" />
-          <h3 className="control_item-title">Pre-Shot Adjustments</h3>
+          <h3 className="control_item-title">The Working Edge</h3>
           <p className="control_item-sub">
-            Fine-tune light, brightness, and camera settings in the app before
-            capturing the image.
+            The short bevel is visible at the foot of the curved metal head.
           </p>
         </div>
         <div className="control_item step-2">
           <div className="control_item-line" />
-          <h3 className="control_item-title">Remote shutter release</h3>
+          <h3 className="control_item-title">The Guide Assembly</h3>
           <p className="control_item-sub">
-            Trigger the camera from your phone to shoot hands-free and stay in
-            the frame.
+            The two rounded guide tips are supported by individual threaded posts.
           </p>
         </div>
         <div className="control_item step-1">
           <div className="control_item-line" />
-          <h3 className="control_item-title">Live preview on your phone</h3>
+          <h3 className="control_item-title">In the Grove</h3>
           <p className="control_item-sub">
-            See the exact composition and framing in real time before taking the
-            shot.
+            A look at the rows of rubber trees where the tapping work takes place.
           </p>
         </div>
         <div className="control_phone-wrap">
           <img
-            src="/assets/images/6a7307133535591f2f8475b2_phone-screen-4.webp"
+            src="/assets/hevex/field-guide-04.webp"
             loading="lazy"
             sizes="100vw"
-            srcSet="/assets/images/6a7307133535591f2f8475b2_phone-screen-4-p-500.webp 500w, /assets/images/6a7307133535591f2f8475b2_phone-screen-4.webp 679w"
-            alt="Snapa app screen for printing photos from phone gallery"
+            srcSet="/assets/hevex/field-guide-04-500.webp 500w, /assets/hevex/field-guide-04.webp 680w"
+            alt="HEVEX field guide chapter on collecting latex"
             className="control_phone-screen step-4"
           />
           <img
-            src="/assets/images/6a7307137da25f8f1eb23193_phone-screen-3.webp"
+            src="/assets/hevex/field-guide-03.webp"
             loading="lazy"
             sizes="100vw"
-            srcSet="/assets/images/6a7307137da25f8f1eb23193_phone-screen-3-p-500.webp 500w, /assets/images/6a7307137da25f8f1eb23193_phone-screen-3.webp 679w"
-            alt="Snapa app pre-shot adjustment controls screen"
+            srcSet="/assets/hevex/field-guide-03-500.webp 500w, /assets/hevex/field-guide-03.webp 680w"
+            alt="HEVEX field guide chapter on the working edge"
             className="control_phone-screen step-3"
           />
           <img
-            src="/assets/images/6a730713d4ee8f25b8352f5d_phone-screen-2.webp"
+            src="/assets/hevex/field-guide-02.webp"
             loading="lazy"
             sizes="100vw"
-            srcSet="/assets/images/6a730713d4ee8f25b8352f5d_phone-screen-2-p-500.webp 500w, /assets/images/6a730713d4ee8f25b8352f5d_phone-screen-2.webp 679w"
-            alt="Snapa app remote shutter release screen"
+            srcSet="/assets/hevex/field-guide-02-500.webp 500w, /assets/hevex/field-guide-02.webp 680w"
+            alt="HEVEX field guide chapter on the guide assembly"
             className="control_phone-screen step-2"
           />
           <img
-            src="/assets/images/6a73012583d4a9bbf6739eb0_phone-screen-1.webp"
+            src="/assets/hevex/field-guide-01.webp"
             loading="lazy"
             sizes="100vw"
-            srcSet="/assets/images/6a73012583d4a9bbf6739eb0_phone-screen-1-p-500.webp 500w, /assets/images/6a73012583d4a9bbf6739eb0_phone-screen-1.webp 680w"
-            alt="Snapa app live preview screen showing camera viewfinder"
+            srcSet="/assets/hevex/field-guide-01-500.webp 500w, /assets/hevex/field-guide-01.webp 680w"
+            alt="HEVEX field guide chapter showing a rubber grove"
             className="control_phone-screen step-1"
           />
           <img
@@ -454,7 +444,7 @@ export function PhoneApp() {
             loading="lazy"
             sizes="100vw"
             srcSet="/assets/images/6a73005ff4ea42dc2234a175_iPhone-p-500.webp 500w, /assets/images/6a73005ff4ea42dc2234a175_iPhone.webp 699w"
-            alt="iPhone displaying the Snapa app"
+            alt=""
             className="control_phone"
           />
         </div>
@@ -463,25 +453,25 @@ export function PhoneApp() {
             <div className="step_num-wrap">
               <div className="text-block">01</div>
             </div>
-            <div className="step_title">Live Preview</div>
+            <div className="step_title">In the Grove</div>
           </div>
           <div className="control_step step-2">
             <div className="step_num-wrap">
               <div>02</div>
             </div>
-            <div className="step_title">Remote shutter release</div>
+            <div className="step_title">The Guide Assembly</div>
           </div>
           <div className="control_step step-3">
             <div className="step_num-wrap">
               <div>03</div>
             </div>
-            <div className="step_title">Pre-Shot Adjustments</div>
+            <div className="step_title">The Working Edge</div>
           </div>
           <div className="control_step step-4">
             <div className="step_num-wrap">
               <div>04</div>
             </div>
-            <div className="step_title">Print from your smartphone gallery</div>
+            <div className="step_title">Latex Collection</div>
           </div>
         </div>
       </div>
@@ -503,35 +493,35 @@ export function Footer() {
   return (
     <footer id="footer" className="footer">
       <h2 className="footer_title">
-        Make <span className="no-wrap-footer">Moments Physical</span>
+        Made <span className="no-wrap-footer">for the Grove</span>
       </h2>
       <div className="footer_content">
         <div className="footer_content-top">
           <div className="footer_content-top-col-3">
             <div className="footer_content-box">
               <div className="footer_link-title">
-                Design concept / web design
+                Guided rubber tapper
               </div>
               <a
-                href="http://t.me/mary_beruleva"
-                target="_blank"
+                href="#hero"
                 className="footer_link"
               >
-                Mary Beruleva
+                HEVEX
               </a>
             </div>
             <div className="footer_content-box">
-              <div className="footer_link-title">Develop</div>
+              <div className="footer_link-title">Product render</div>
               <a
-                href="http://t.me/art_kalinin"
+                href="/assets/hevex/reference-render.jpg"
                 target="_blank"
+                rel="noreferrer"
                 className="footer_link"
               >
-                Artem Kalinin
+                Roller &amp; ball design
               </a>
             </div>
             <div className="footer_content-box">
-              <div className="footer_link-title">Art direction</div>
+              <div className="footer_link-title">Original site design</div>
               <a
                 href="https://agency.uprock.ru/"
                 target="_blank"
@@ -550,7 +540,7 @@ export function Footer() {
               >
                 {'\n'}
                 <path
-                  d="M30.3184 0.5C32.418 0.5 34.2979 0.871094 35.958 1.61328C37.6182 2.3457 38.9316 3.37598 39.8984 4.7041C40.8555 6.03223 41.334 7.58008 41.334 9.34766C41.334 11.4961 40.6211 13.2197 39.1953 14.5186C37.7598 15.8076 35.8066 16.7695 33.3359 17.4043L29.9229 18.2832C28.8486 18.5566 27.9111 18.8691 27.1104 19.2207C26.2998 19.5625 25.6699 19.9922 25.2207 20.5098C25.0512 20.7013 24.9126 20.9121 24.8057 21.1426C24.8696 21.5691 24.9023 22.0173 24.9023 22.4873C24.9023 22.9523 24.8695 23.4023 24.8066 23.8379C24.9317 24.1432 25.0973 24.4311 25.3086 24.6992C25.8164 25.334 26.5195 25.832 27.418 26.1934C28.3066 26.5449 29.3418 26.7207 30.5234 26.7207C31.6562 26.7207 32.6816 26.5498 33.5996 26.208C34.5078 25.8662 35.2451 25.3486 35.8115 24.6553C36.3779 23.9619 36.7002 23.0928 36.7783 22.0479H42.125C42.0469 24.04 41.5293 25.7295 40.5723 27.1162C39.6055 28.5029 38.2676 29.5576 36.5586 30.2803C34.8398 31.0029 32.8135 31.3643 30.4795 31.3643C28.0771 31.3643 26.0312 30.9932 24.3418 30.251C23.4507 29.8567 22.6708 29.3819 22 28.8291C21.3292 29.3819 20.5493 29.8567 19.6582 30.251C17.9688 30.9932 15.9229 31.3643 13.5205 31.3643C11.1865 31.3643 9.16016 31.0029 7.44141 30.2803C5.73242 29.5576 4.39453 28.5029 3.42773 27.1162C2.4707 25.7295 1.95313 24.04 1.875 22.0479H7.22168C7.2998 23.0928 7.62207 23.9619 8.18848 24.6553C8.75488 25.3486 9.49219 25.8662 10.4004 26.208C11.3184 26.5498 12.3438 26.7207 13.4766 26.7207C14.6582 26.7207 15.6934 26.5449 16.582 26.1934C17.4805 25.832 18.1836 25.334 18.6914 24.6992C18.9026 24.4312 19.0673 24.1431 19.1924 23.8379C19.1295 23.4024 19.0977 22.9522 19.0977 22.4873C19.0977 22.0173 19.1294 21.5691 19.1934 21.1426C19.0865 20.9123 18.9487 20.7012 18.7793 20.5098C18.3301 19.9922 17.7002 19.5625 16.8896 19.2207C16.0889 18.8691 15.1514 18.5566 14.0771 18.2832L10.6641 17.4043C8.19336 16.7695 6.24023 15.8076 4.80469 14.5186C3.37891 13.2197 2.66602 11.4961 2.66602 9.34766C2.66602 7.58008 3.14453 6.03223 4.10156 4.7041C5.06836 3.37598 6.38184 2.3457 8.04199 1.61328C9.70215 0.871094 11.582 0.5 13.6816 0.5C15.8105 0.5 17.6758 0.871094 19.2773 1.61328C20.3342 2.09367 21.2414 2.6985 22 3.42676C22.7586 2.6985 23.6658 2.09367 24.7227 1.61328C26.3242 0.871094 28.1895 0.5 30.3184 0.5ZM30.3916 5.09961C28.7803 5.09961 27.4717 5.45605 26.4658 6.16895C25.4502 6.88184 24.874 7.87793 24.7373 9.15723H19.2627C19.126 7.87793 18.5498 6.88184 17.5342 6.16895C16.5283 5.45605 15.2197 5.09961 13.6084 5.09961C12.4756 5.09961 11.5039 5.27051 10.6934 5.6123C9.88281 5.9541 9.2627 6.41797 8.83301 7.00391C8.40332 7.58984 8.18359 8.25879 8.17383 9.01074C8.17383 9.63574 8.31543 10.1777 8.59863 10.6367C8.8916 11.0957 9.28711 11.4863 9.78516 11.8086C10.2832 12.1211 10.835 12.3848 11.4404 12.5996C12.0459 12.8145 12.6563 12.9951 13.2715 13.1416L16.084 13.8447C17.2168 14.1084 18.3057 14.4648 19.3506 14.9141C20.331 15.3317 21.2137 15.8515 22 16.4717C22.7863 15.8515 23.669 15.3317 24.6494 14.9141C25.6943 14.4648 26.7832 14.1084 27.916 13.8447L30.7285 13.1416C31.3437 12.9951 31.9541 12.8145 32.5596 12.5996C33.165 12.3848 33.7168 12.1211 34.2148 11.8086C34.7129 11.4863 35.1084 11.0957 35.4014 10.6367C35.6846 10.1777 35.8262 9.63574 35.8262 9.01074C35.8164 8.25879 35.5967 7.58984 35.167 7.00391C34.7373 6.41797 34.1172 5.9541 33.3066 5.6123C32.4961 5.27051 31.5244 5.09961 30.3916 5.09961Z"
+                  d="M5 4h6v9h22V4h6v24h-6v-9H11v9H5z M19 7l3-4 3 4-3 4z"
                   fill="currentcolor"
                 />
                 {'\n'}
@@ -565,31 +555,31 @@ export function Footer() {
                 data-scroll-offset-rem="5"
                 className="footer_nav-link"
               >
-                Camera
+                The Tool
               </a>
               <a
                 href="#Print"
                 data-scroll-offset-vh="200"
                 className="footer_nav-link"
               >
-                Prints
+                The Grove
               </a>
               <a
                 href="#Choose"
                 data-scroll-offset-rem="5"
                 className="footer_nav-link"
               >
-                Presets
+                Gallery
               </a>
               <a
                 href="#mobile-app"
                 data-scroll-offset-rem="5"
                 className="footer_nav-link"
               >
-                Mobile App
+                Field Guide
               </a>
               <div id="order" className="footer_nav-link">
-                Order
+                Enquire
               </div>
             </nav>
           </div>

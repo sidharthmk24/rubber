@@ -2,11 +2,11 @@ export function Preloader() {
   return (
     <div className="preloader">
       <div className="preloader_logo">
-        <div className="s">S</div>
-        <div className="n">n</div>
-        <div className="a">a</div>
-        <div className="p">p</div>
-        <div className="a2">a</div>
+        <div className="s">H</div>
+        <div className="n">E</div>
+        <div className="a">V</div>
+        <div className="p">E</div>
+        <div className="a2">X</div>
       </div>
     </div>
   );
@@ -17,11 +17,11 @@ export function OrderPopup() {
     <div className="popup-order">
       <div className="order_header">
         <img
-          src="/assets/images/6a7449772d47aa78245ed471_logo-dark.svg"
+          src="/assets/hevex/logo.svg"
           loading="lazy"
           width="44"
           height="32"
-          alt="Snapa"
+          alt="HEVEX"
           className="order_logo"
         />
         <div className="order_close-btn">
@@ -43,20 +43,20 @@ export function OrderPopup() {
       </div>
       <div data-lenis-prevent="true" className="order_content-wrap">
         <img
-          src="/assets/images/6a744321584b9c46e54d5d1c_order.webp"
+          src="/assets/hevex/enquiry-tool.webp"
           loading="lazy"
           width="1830"
           height="1840"
           sizes="100vw"
-          srcSet="/assets/images/6a744321584b9c46e54d5d1c_order-p-500.webp 500w, /assets/images/6a744321584b9c46e54d5d1c_order-p-800.webp 800w, /assets/images/6a744321584b9c46e54d5d1c_order-p-1080.webp 1080w, /assets/images/6a744321584b9c46e54d5d1c_order-p-1600.webp 1600w, /assets/images/6a744321584b9c46e54d5d1c_order.webp 1830w"
-          alt="Snapa instant camera"
+          srcSet="/assets/hevex/enquiry-tool-500.webp 500w, /assets/hevex/enquiry-tool-800.webp 800w, /assets/hevex/enquiry-tool.webp 1254w"
+          alt="HEVEX roller-and-ball guided rubber tapping knife"
           className="order_img"
         />
         <div className="order-form w-form">
           <p className="form_title">
-            <span className="text-grey">Purchase your</span>
+            <span className="text-grey">Enquire about</span>
             <br />
-            Snapa Instant Camera
+            HEVEX Rubber Tapper
           </p>
           <form
             id="wf-form-Order"
@@ -69,156 +69,132 @@ export function OrderPopup() {
             <div className="form_products-list">
               <div className="form_products-group">
                 <div className="form_group-title">
-                  This is some text inside of a div block.
+                  What are you interested in?
                 </div>
-                <div className="form_cards-wrap">
+                <div className="form_cards-wrap form_cards-wrap--split">
                   <label className="product-card w-radio">
                     <input
                       className="w-form-formradioinput product-card_item w-radio-input"
-                      data-price="250"
-                      name="Camera"
-                      data-name="Camera"
+                      name="Enquiry-Type"
+                      data-name="Enquiry Type"
                       type="radio"
-                      id="Pearl"
+                      id="Tool-Enquiry"
                       required
                       defaultChecked
-                      defaultValue="Pearl"
+                      defaultValue="Tool enquiry"
                     />
-                    <span
-                      className="product-card_title w-form-label"
-                      htmlFor="Pearl"
-                    >
-                      Pearl
-                    </span>
-                    <div className="product-card_price">$250</div>
+                    <div className="product-card_copy">
+                      <span className="product-card_title w-form-label">Tool Enquiry</span>
+                      <div className="product-card_price">Availability</div>
+                    </div>
                     <img
-                      src="/assets/images/6a746685fc28e421fdebf4e2_snapa-Pearl.webp"
+                      src="/assets/hevex/card-tool.webp"
                       loading="lazy"
-                      alt="Snapa instant camera in Pearl"
+                      alt="Side view of the HEVEX tapping knife"
                       className="product-card_image"
                     />
                   </label>
-                  <label data-price="250" className="product-card w-radio">
+                  <label className="product-card w-radio">
                     <input
                       type="radio"
-                      name="Camera"
-                      id="Matte-Black"
-                      data-name="Camera"
+                      name="Enquiry-Type"
+                      id="Field-Demo"
+                      data-name="Enquiry Type"
                       required
-                      data-price="275"
                       className="w-form-formradioinput product-card_item w-radio-input"
-                      defaultValue="Matte Black"
+                      defaultValue="Field demo"
                     />
-                    <span
-                      className="product-card_title w-form-label"
-                      htmlFor="Matte-Black"
-                    >
-                      Matte Black
-                    </span>
-                    <div className="product-card_price">$275</div>
+                    <div className="product-card_copy">
+                      <span className="product-card_title w-form-label">Field Demo</span>
+                      <div className="product-card_price">In the grove</div>
+                    </div>
                     <img
                       loading="lazy"
-                      src="/assets/images/6a746685a9b02f5de82c4fdf_snapa-MatteBlack.webp"
-                      alt="Snapa instant camera in Matte Black"
+                      src="/assets/hevex/card-field.webp"
+                      alt="HEVEX tapping knife in a rubber grove"
                       className="product-card_image"
                     />
                   </label>
-                  <label data-price="250" className="product-card w-radio">
+                  <label className="product-card w-radio">
                     <input
                       type="radio"
-                      name="Camera"
-                      id="Soft-Beige"
-                      data-name="Camera"
+                      name="Enquiry-Type"
+                      id="Tool-Specifications"
+                      data-name="Enquiry Type"
                       required
-                      data-price="275"
                       className="w-form-formradioinput product-card_item w-radio-input"
-                      defaultValue="Soft Beige"
+                      defaultValue="Specifications"
                     />
-                    <span
-                      className="product-card_title w-form-label"
-                      htmlFor="Soft-Beige"
-                    >
-                      Soft Beige
-                    </span>
-                    <div className="product-card_price">$275</div>
+                    <div className="product-card_copy">
+                      <span className="product-card_title w-form-label">Specifications</span>
+                      <div className="product-card_price">Product details</div>
+                    </div>
                     <img
                       loading="lazy"
-                      src="/assets/images/6a7466858745e8c281e79f3e_snapa-SoftBeige.webp"
-                      alt="Snapa instant camera in Soft Beige"
+                      src="/assets/hevex/card-mechanism.webp"
+                      alt="HEVEX guide assembly and cutting head"
                       className="product-card_image"
                     />
                   </label>
                 </div>
               </div>
               <div className="form_products-group">
-                <div className="form_group-title">Choose your Accessories</div>
-                <div className="form_cards-wrap">
+                <div className="form_group-title">Include details about</div>
+                <div className="form_cards-wrap form_cards-wrap--split">
                   <label className="w-checkbox product-card">
                     <input
                       type="checkbox"
-                      id="Extra-Paper-Pack"
-                      name="Extra-Paper-Pack"
-                      data-name="Extra Paper Pack"
-                      data-price="15"
+                      id="Cutting-Head"
+                      name="Cutting-Head"
+                      data-name="Cutting Head"
                       className="w-checkbox-input product-card_item"
                     />
-                    <span
-                      className="product-card_title w-form-label"
-                      htmlFor="Extra-Paper-Pack"
-                    >
-                      Extra Paper Pack
-                    </span>
-                    <div className="product-card_price">$15</div>
+                    <div className="product-card_copy">
+                      <span className="product-card_title w-form-label">Cutting Head</span>
+                      <div className="product-card_price">Beveled edge</div>
+                    </div>
                     <img
                       loading="lazy"
-                      src="/assets/images/6a746684fd21e46b8c889052_Extra-Paper-Pack.webp"
-                      alt="Snapa extra instant paper pack"
+                      src="/assets/hevex/card-edge.webp"
+                      alt="Close-up of the HEVEX cutting edge"
                       className="product-card_image"
                     />
                   </label>
                   <label className="w-checkbox product-card">
                     <input
                       type="checkbox"
-                      id="Camera-Strap"
-                      name="Camera-Strap"
-                      data-name="Camera Strap"
-                      data-price="50"
+                      id="Roller-Guides"
+                      name="Roller-Guides"
+                      data-name="Roller and Ball Guides"
                       className="w-checkbox-input product-card_item"
                     />
-                    <span
-                      className="product-card_title w-form-label"
-                      htmlFor="Camera-Strap"
-                    >
-                      Camera Strap
-                    </span>
-                    <div className="product-card_price">$50</div>
+                    <div className="product-card_copy">
+                      <span className="product-card_title w-form-label">Roller &amp; Ball Guides</span>
+                      <div className="product-card_price">Contact points</div>
+                    </div>
                     <img
                       loading="lazy"
-                      src="/assets/images/6a746685df467e11b4ef40d8_Camera-Strap.webp"
-                      alt="Snapa camera strap"
+                      src="/assets/hevex/card-guides.webp"
+                      alt="Close-up of the HEVEX guide posts"
                       className="product-card_image"
                     />
                   </label>
                   <label className="w-checkbox product-card">
                     <input
                       type="checkbox"
-                      id="Protective-Case"
-                      name="Protective-Case"
-                      data-name="Protective Case"
-                      data-price="75"
+                      id="Wooden-Grip"
+                      name="Wooden-Grip"
+                      data-name="Wooden Grip"
                       className="w-checkbox-input product-card_item"
                     />
-                    <span
-                      className="product-card_title w-form-label"
-                      htmlFor="Protective-Case"
-                    >
-                      Protective Case
-                    </span>
-                    <div className="product-card_price">$75</div>
+                    <div className="product-card_copy">
+                      <span className="product-card_title w-form-label">Wooden Grip</span>
+                      <div className="product-card_price">Handle profile</div>
+                    </div>
                     <img
                       loading="lazy"
-                      src="/assets/images/6a746685dc18d86eaa4682a9_Protective-Case.webp"
-                      alt="Snapa protective case"
+                      src="/assets/hevex/card-grip.webp"
+                      alt="Close-up of the shaped wooden grip"
                       className="product-card_image"
                     />
                   </label>
@@ -231,7 +207,7 @@ export function OrderPopup() {
                   id="w-node-c8bf3db0-9c05-4339-aa37-6b6159ae9ed2-04a25b14"
                   className="form_group-title"
                 >
-                  Shipping Information
+                  Contact Details
                 </div>
                 <div className="form_field">
                   <input
@@ -313,12 +289,12 @@ export function OrderPopup() {
                 </div>
               </div>
               <div className="form_total">
-                <div className="order-form_total-value">$250</div>
+                <div className="order-form_total-value">By enquiry</div>
                 <input
                   type="submit"
                   data-wait=".."
                   className="form_button w-button"
-                  value="Order"
+                  value="Preview Enquiry"
                 />
               </div>
             </div>
@@ -326,9 +302,9 @@ export function OrderPopup() {
           <div className="form_success w-form-done">
             <div className="form_success-wrap">
               <div className="form_success-text">
-                Your selections are complete.
+                Your enquiry preview is complete.
                 <br />
-                This preview does not place an order.
+                Your details stayed in this browser.
               </div>
               <a href="#" className="form_button w-button">
                 Close popup
