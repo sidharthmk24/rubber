@@ -93,8 +93,8 @@ export function startSnapaMotion() {
         mask: 'chars',
         autoSplit: true,
         onSplit: function (self) {
+          if (finished) return;
           if (masterTimeline) masterTimeline.kill();
-          stopRequested = false;
 
           var tracks = self.chars.map(function (char, idx) {
             var mask = char.parentNode;
@@ -144,6 +144,7 @@ export function startSnapaMotion() {
 
           var introTl = gsap.timeline({
             onComplete: function () {
+              if (finished) return;
               if (stopRequested) {
                 phase = 'done';
                 finishLoading();
@@ -176,6 +177,10 @@ export function startSnapaMotion() {
     function finishLoading() {
       if (finished) return;
       finished = true;
+      if (masterTimeline) {
+        masterTimeline.pause(0);
+        masterTimeline.kill();
+      }
 
       preloaderDone = true;
       document.dispatchEvent(new CustomEvent('snapa:preloaderDone'));
@@ -255,10 +260,10 @@ export function startSnapaMotion() {
       setTimeout(stopLetterLoopAndProceed, remaining);
     });
 
-    setTimeout(stopLetterLoopAndProceed, HARD_FALLBACK_TIME);
+    setTimeout(finishLoading, HARD_FALLBACK_TIME);
 
     function begin() {
-      startLetterLoop();
+      if (!finished) startLetterLoop();
     }
 
     if (document.fonts && document.fonts.ready) {
