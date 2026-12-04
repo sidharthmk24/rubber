@@ -1,0 +1,110 @@
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+@import "./snapa.css";
+
+html { font-size: calc(-0.0008620689655174374rem + 0.8340517241379312vw); }
+  @media screen and (max-width:1920px) { html { font-size: calc(-0.0008620689655173264rem + 0.8340517241379312vw); } }
+  @media screen and (max-width:992px) { html { font-size: calc(0.0014285714285714457rem + 2.080357142857143vw); } }
+  @media screen and (max-width:768px) { html { font-size: calc(0rem + 2.0833333333333335vw); } }
+  @media screen and (max-width:480px) { html { font-size: calc(-2.220446049250313e-16rem + 4.2666666666666675vw); } }
+  @media screen and (max-width:375px) { html { font-size: calc(-0.00267379679144385rem + 4.27807486631016vw); } }
+
+  html, body {
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none; /* IE 10+ */
+  }
+  html::-webkit-scrollbar,
+  body::-webkit-scrollbar {
+    display: none; /* Chrome, Safari */
+  }
+
+  /* Make text look crisper and more legible in all browsers */
+  body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  
+  /* Focus state style for keyboard navigation for the focusable elements */
+  *[tabindex]:focus-visible,
+    input[type="file"]:focus-visible {
+     outline: 0.125rem solid #4d65ff;
+     outline-offset: 0.125rem;
+  }
+  
+  /* Set color style to inherit */
+  .inherit-color * {
+      color: inherit;
+  }
+
+  /* Scroll-linked camera details */
+  .feature-scroll_image-slide.is-next {
+    transform: translate(0, 100%);
+  }
+  .feature-scroll_image-slide.is-prev {
+    transform: translate(0, -100%);
+  }
+  .feature-scroll_image-slide.is-active {
+    transform: translate(0);
+  }
+  .feature-scroll_image-slide.is-active .feature-scroll_img {
+    transform: scale(1);
+  }
+  .list-item-active {
+    color: #DE2900;
+  }
+  .list-item-active .list-item_icon {
+    transform: scale(1);
+  }
+  .list-item-active .list-item_line {
+    background-color: #DE2900;
+  }
+  .mask-scroll_marker {
+    opacity: 0;
+  }
+  .mask-scroll_markers {
+    pointer-events: none;
+  }
+  
+  /* Camera design reveal */
+  .mask-scroll_screen {
+    transition: clip-path .8s ease;
+    clip-path: polygon(100% -100%, 100% 100%, -100% 100%);
+  }
+  .mask-scroll_screen.is-next {
+    clip-path: polygon(100% 100%, 100% 100%, 100% 100%);
+  }
+  
+  /* Preset gallery reveal */
+  .choose_screen {
+    transition: clip-path .8s ease;
+    clip-path: circle(150% at 100% 50%);
+  }
+  .choose_screen.is-next {
+    clip-path: circle(0% at 100% 50%);
+  }
+  @media screen and (max-width: 992px) {
+    .choose_screen {
+      clip-path: circle(150% at 50% 100%);
+    }
+    .choose_screen.is-next {
+      clip-path: circle(0% at 50% 100%);
+    }
+  }
+
+html.lenis, html.lenis body {
+          height: auto;
+        }
+        .lenis.lenis-smooth {
+          scroll-behavior: auto !important;
+        }
+        .lenis.lenis-smooth[data-lenis-prevent] {
+          overscroll-behavior: contain;
+        }
+        .lenis.lenis-stopped {
+          overflow: hidden;
+        }
+        .lenis.lenis-smooth iframe {
+          pointer-events: none;
+        }
